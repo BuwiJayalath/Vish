@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vish 💘 Be My Valentine?</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Ambient background -->
+  <div class="bg">
+    <div class="glow g1"></div>
+    <div class="glow g2"></div>
+    <div class="glow g3"></div>
+    <div class="grain"></div>
+  </div>
+
+  <!-- Floating hearts -->
+  <div class="hearts" aria-hidden="true"></div>
+
+  <main class="wrap">
+
+    <!-- CARD: STEP 1 -->
+    <section class="card" id="step1" aria-label="Valentine question">
+      <div class="topline">
+        <div class="badge">
+          <span class="dot"></span>
+          <span>Private Invite • Valentine Edition</span>
+        </div>
+
+        <!-- Cute Lion (SVG) -->
+        <div class="lion" title="Vish's Lion">
+          <svg viewBox="0 0 200 200" role="img" aria-label="Cute lion face">
+            <defs>
+              <linearGradient id="mane" x1="0" x2="1">
+                <stop offset="0" stop-color="#ffcc66"/>
+                <stop offset="1" stop-color="#ff8fb6"/>
+              </linearGradient>
+            </defs>
+            <circle cx="100" cy="100" r="76" fill="url(#mane)" opacity="0.95"/>
+            <circle cx="100" cy="110" r="58" fill="#ffe7bf"/>
+            <circle cx="62" cy="72" r="14" fill="#ffe7bf"/>
+            <circle cx="138" cy="72" r="14" fill="#ffe7bf"/>
+            <circle cx="62" cy="72" r="6" fill="#ffb4c9"/>
+            <circle cx="138" cy="72" r="6" fill="#ffb4c9"/>
+            <circle cx="78" cy="102" r="8" fill="#2a1b1b"/>
+            <circle cx="122" cy="102" r="8" fill="#2a1b1b"/>
+            <path d="M92 132c10 10 16 10 16 0" stroke="#2a1b1b" stroke-width="6" stroke-linecap="round" fill="none"/>
+            <path d="M90 118c6 6 14 6 20 0" stroke="#2a1b1b" stroke-width="6" stroke-linecap="round" fill="none"/>
+            <circle cx="100" cy="118" r="7" fill="#2a1b1b"/>
+            <path d="M56 114c12 6 20 6 32 0" stroke="#ff9dbd" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.8"/>
+            <path d="M112 114c12 6 20 6 32 0" stroke="#ff9dbd" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.8"/>
+          </svg>
+        </div>
+      </div>
+
+      <h1 class="title">
+        BABY, will you be my <span class="shine">Valentine</span>?
+      </h1>
+
+      <p class="subtitle">
+        I made this just for you....🦁💛
+      </p>
+
+      <div class="divider"></div>
+
+      <div class="btnRow" id="btnRow">
+        <button class="btn yes" id="yesBtn">
+          <span class="btnIcon"></span>
+          Yes, obviously 💗
+        </button>
+
+        <button class="btn no" id="noBtn">
+          <span class="btnIcon"></span>
+          No
+        </button>
+      </div>
+
+      <p class="hint" id="hint">
+        
+      </p>
+    </section>
+
+    <!-- CARD: STEP 2 -->
+    <section class="card hidden" id="step2" aria-label="Celebration screen">
+      <div class="celebrateTop">
+        <div class="miniBadge">
+          <span class="pulse"></span>
+          <span>Confirmed 💘</span>
+        </div>
+        <h2 class="title2">YAYYYYY! I knew it 😭💖</h2>
+        <p class="subtitle2" id="captionText">
+          
+        </p>
+      </div>
+
+      <div class="videoWrap">
+        <video id="celebrateVideo" playsinline preload="auto" muted loop>
+          <!-- Put your video file name here -->
+          <source src="video.mp4" type="video/mp4" />
+        </video>
+
+        <!-- If autoplay is blocked, user can tap this -->
+        <button class="videoOverlay hidden" id="videoOverlay" type="button">
+          
+        </button>
+      </div>
+
+      <div class="actions">
+        <button class="btn ghost" id="replayBtn">Replay 💗</button>
+      </div>
+
+      <p class="tiny">
+      </p>
+    </section>
+
+  </main>
+
+  <!-- confetti layer -->
+  <canvas id="confetti" aria-hidden="true"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>
